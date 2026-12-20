@@ -31,6 +31,53 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Add code here
-## Sample Output
+~~~
+class Details:
+    def getName(self):
+        self.name = input("Enter name: ")
 
+    def getAge(self):
+        self.age = input("Enter age: ")
+
+class Employee(Details):
+    def getEmployeeDetails(self):
+        self.getName()
+        self.getAge()
+        self.employee_id = input("Enter employee ID: ")
+        self.department = input("Enter department: ")
+
+    def display(self):
+        print("Employee Details")
+        print("Name:", self.name)
+        print("Age:", self.age)
+        print("Employee ID:", self.employee_id)
+        print("Department:", self.department)
+
+class Patient(Details):
+    def getPatientDetails(self):
+        self.getName()
+        self.getAge()
+        self.patient_id = input("Enter patient ID: ")
+        self.disease = input("Enter disease: ")
+
+    def display(self):
+        print("Patient Details")
+        print("Name:", self.name)
+        print("Age:", self.age)
+        print("Patient ID:", self.patient_id)
+        print("Disease:", self.disease)
+
+e = Employee()
+e.getEmployeeDetails()
+e.display()
+
+p = Patient()
+p.getPatientDetails()
+p.display()
+~~~
+
+## Sample Output
+<img width="868" height="892" alt="image" src="https://github.com/user-attachments/assets/49e1a9d2-78a9-4fcf-9909-490b403faf93" />
+
+## Result:
+Thus, the Python program to demonstrate Hierarchical Inheritance using Employee and Patient details was executed successfully, and the expected output was obtained.
